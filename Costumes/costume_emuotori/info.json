@@ -4,10 +4,10 @@
   "description": "Karschloch on DeviantArt",
   "file": "costume_emuotori",
   "type": "costume",
+  "group": "PJSK",
   "keepBase": false,
   "boneOffsets": [
     { "bone": "Body_LOD0 (merge)", "x": 0, "y": 0, "z": 0 },
-    { "bone": "Torso_C_jnt_NoStrechSquash", "x": 0, "y": 0.00684391, "z": 3.4669E-11 },
     { "bone": "Chest_C_jnt", "x": -8.97163E-12, "y": 0.00287346, "z": -1.61489E-10 },
     { "bone": "Head_C_jnt01", "x": 8.12039E-11, "y": 0.00249116, "z": 0.000601744 },
     { "bone": "Eye_L_jnt", "x": -0.00120082, "y": 0.000940458, "z": 0.0038002 },
